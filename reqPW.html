@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Change Password</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="reqPW.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <img src="picture/FIFATVRI.png" class="main-logo">
+
+    <div class="form-section">
+        <h2>Requesting Change Password</h2>
+
+        <form onsubmit="submitPWRequest(event)">
+
+            <input type="text" placeholder="Username" required>
+            <input type="text" placeholder="New Username">
+            <input type="password" placeholder="Password" required>
+            <input type="password" placeholder="New Password" required>
+
+            <button type="submit" class="btn-primary">
+                Kirim
+            </button>
+
+        </form>
+    </div>
+
+</div>
+
+<footer class="footer">
+    <img src="picture/logo.png" class="footer-logo" onerror="this.style.display='none'">
+    <div class="social-icons">
+    <a href="https://www.facebook.com/TVRINasional" 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    title="Facebook"> 
+     <img src="picture/FB.png" alt="Facebook"> 
+    </a> 
+    
+    <a href="https://www.instagram.com/tvrinasional/" 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    title="Instagram"> 
+     <img src="picture/IG.png" alt="Instagram"> 
+    </a> 
+    
+    <a href="https://www.X.com/@TVRINasional" 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    title="YouTube"> 
+     <img src="picture/X.png" alt="YouTube"> 
+    </a> 
+    
+    <a href="https://www.youtube.com/@tvrinasional" 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    title="YouTube"> 
+     <img src="picture/YT.png" alt="YouTube"> 
+    </a> 
+ </div>
+</footer>
+
+<script src="reqPW.js"></script>
+</body>
+</html>

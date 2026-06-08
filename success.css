@@ -1,0 +1,249 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg,
+        #102a63 0%,
+        #3b6fdc 50%,
+        #bcd7ff 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 40px;
+}
+
+.success-container {
+    position: relative;
+    width: 1100px;
+    max-width: 95%;
+    height: 480px;
+    padding: 60px;
+    border-radius: 133px;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(35px);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 40px 80px rgba(0,0,0,0.25);
+}
+
+.main-logo { 
+    position: absolute;
+    left: -315px;
+    top: 53%;
+    transform: translateY(-50%);
+    width: 1138px;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 25px 45px rgba(0,0,0,0.35));
+}
+
+.form-section {
+    position: absolute;
+    right: 80px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 380px;
+
+    text-align: center;
+}
+
+.success-content {
+    position: absolute; 
+    right: 80px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 380px;
+    text-align: center;
+}
+
+.success-content h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 30px;
+}
+
+.checkmark-container {
+    margin: 0 auto 30px;  
+    width: 180px;         
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkmark-large {
+    width: 200%;
+    height: 200%;
+    border-radius: 50%;   
+    object-fit: contain;
+}
+
+.keluar-btn {
+    width: 100%;
+    max-width: 320px;
+    padding: 14px;
+    border-radius: 18px;
+    border: none;
+    background: #000;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.keluar-btn:hover {
+    background: #1f2937;
+    transform: translateY(-1px);
+}
+
+.forgot-password {
+    margin-top: 14px;
+    font-size: 11px;
+    text-align: center;
+    color: white;
+}
+
+.forgot-password a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 40px;
+    background-color: #d9d9d9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+
+.footer-logo { height: 36px; }
+
+.social-icons {
+    display: flex;
+    gap: 14px;
+}
+
+.social-icons a {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.social-icons img { width: 18px; height: 18px; object-fit: contain; }
+
+.social-icons a:hover {
+    background: rgba(255,255,255,0.45);
+    transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+    .success-container { padding: 30px; }
+    .main-logo { 
+        position: static; 
+        left: auto; 
+        width: 100%; 
+        max-width: 400px; 
+        height: auto; 
+        margin: 0 auto 20px; 
+    }
+    .success-content { 
+        position: static; 
+        right: auto; 
+        top: auto; 
+        transform: none; 
+    }
+}
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px 12px 70px;
+    }
+
+    .success-container {
+        width: 100%;
+        height: auto;
+        padding: 28px 20px;
+        border-radius: 28px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .main-logo {
+        position: static;
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto 18px;
+        transform: none;
+        display: block;
+    }
+
+    .success-content {
+        position: static;
+        transform: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .success-content h1 {
+        font-size: 20px;
+        margin-bottom: 22px;
+    }
+
+    .checkmark-container {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 24px;
+    }
+
+    .checkmark-large {
+        width: 200%;
+        height: 200%;
+    }
+
+    .keluar-btn {
+        max-width: 100%;
+    }
+
+    .forgot-password {
+        font-size: 12px;
+        color: #0f172a;
+    }
+
+    .footer {
+        height: 48px;
+        padding: 0 12px;
+    }
+
+    .social-icons a {
+        width: 30px;
+        height: 30px;
+    }
+
+    .social-icons img {
+        width: 16px;
+        height: 16px;
+    }
+}
